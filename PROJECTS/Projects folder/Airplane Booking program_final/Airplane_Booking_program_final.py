@@ -8,13 +8,13 @@
 ######__________________________________________________________________
 
 
-#      1st menue Welcome to the Travel Booking System 
-1. Book a flight 
-2. Book a hotel 
-3. Book a car rental 
-4. View booking details 
-5. Exit 
-Please select an option (1-5): 
+# #      1st menue Welcome to the Travel Booking System 
+# 1. Book a flight 
+# 2. Book a hotel 
+# 3. Book a car rental 
+# 4. View booking details 
+# 5. Exit 
+# Please select an option (1-5): 
 
 ### second menue ppop up  DESTINATION / FLICGHT
 Where are you heading? 
@@ -70,6 +70,24 @@ def display_menu():
     print("3. Book a car rental") 
     print("4. View booking details")
     print("5. Exit")
+    print("Please select an option (1-5): ")
+
+#Book a flight 
+def book_flight(booking):
+    destination = input("Where are you heading? ")
+    flight_price = float(input("Enter the price of your flight: "))
+
+    #Check for invalid price
+    if flight_price = float(input("Enter the price of your flight: " ))
+
+    #check for invlaid price
+    if flight_price < 0:
+        raise ValueError("Flight price must be grater than 0.")
+    booking["destination"] = destination
+    booking ["flight"] = flight_price
+
+    print(f"Flight to {destination} booked for $ {flight_price}.")
+# book a hotel 
 
 
 # while loop options
