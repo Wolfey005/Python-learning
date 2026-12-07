@@ -64,12 +64,12 @@ booking = {
 
 # display menue options
 def display_menu():
-    Welcome to the Travel Booking System 
-    1. Book a flight 
-    2. Book a hotel 
-    3. Book a car rental 
-    4. View booking details
-    5. Exit 
+    print("\nWelcome to the Travel Booking System") 
+    print("1. Book a flight")"
+    print("2. Book a hotel")
+    print("3. Book a car rental") 
+    print("4. View booking details")
+    print("5. Exit")
 
 
 # while loop options
