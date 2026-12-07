@@ -25,6 +25,25 @@
 ##############################################################################################################################################
 import csv
 # Write a program that first reads in the name of an input file and 
+<<<<<<< HEAD
+
+file_name = input()
+# # then reads the file using the csv.reader() method. 
+with open(file_name, "r") as csvfile:
+    words_reader = csv.reader(csvfile,)
+    
+    for row in words_reader:
+        printed = []
+    for word in row :
+        if word not in printed:
+            print(f"{word} - {row.count(word)}")
+            printed.append(word)
+
+
+
+=======
+=======
+>>>>>>> c88e96efec1510166c221ea36d1590e5165df94e
 with open("grades.csv", "r") as csvfile:
     grades_reader = csv.reader(csvfile, delimiter=",")
 
@@ -36,4 +55,9 @@ with open("grades.csv", "r") as csvfile:
 
 # The file contains a list of words separated by commas.
 
+<<<<<<< HEAD
 #  The program must output the words and their frequencies (the number of times each word appears in the file) without any duplicates.
+
+=======
+#  The program must output the words and their frequencies (the number of times each word appears in the file) without any duplicates.
+>>>>>>> c88e96efec1510166c221ea36d1590e5165df94e

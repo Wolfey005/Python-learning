@@ -1,0 +1,79 @@
+Final Project 
+Instructions: 
+You are tasked with building a Travel Booking System that allows users to: 
+1) Choose their destination. 
+2) Book a flight, hotel, and car rental. 
+3) Receive discounts: 
+• 10% off for booking both a flight and a hotel. 
+• 20% off for booking all three: flight, hotel, and car rental. 
+4) View the booking details and the total price. 
+5) Exit the program when they’re done. 
+_______________________________________________________
+
+The program will run until the user selects the option to quit. The system will handle basic 
+exceptions, such as invalid inputs, and continuously prompt users for new actions. 
+Requirements: 
+• Users can enter their destination, flight price, hotel price, and car rental price. 
+• Apply the discounts based on the choices made. 
+• The program will loop until the user selects the option to exit. 
+Submission: 
+As a student, you are being asked to submit the following: 
+1) A .py file, so your instructor can test your code. Do not submit a .txt file with Python code 
+2) Ensure your .py file is properly forma ed with clear inden on and nota ons that explain 
+each of the programming steps 
+3) The .py file containing the code should be testable in its as is format. The instructor will not 
+make any changes 
+4) If the code in the file presents any error, substan al point will be taken off. So, be sure you 
+test this final project thoroughly before submission 
+____________________________________________________
+Sample Output: 
+Welcome to the Travel Booking System 
+1. Book a flight 
+2. Book a hotel 
+3. Book a car rental 
+4. View booking details 
+5. Exit 
+
+Please select an option (1-5): 
+1 
+Where are you heading? 
+Las Vegas 
+Enter the price of your flight: 
+200 
+Flight to Las Vegas booked for $200.0. 
+Welcome to the Travel Booking System 
+1. Book a flight 
+2. Book a hotel 
+3. Book a car rental 
+4. View booking details 
+5. Exit 
+Please select an option (1-5): 
+2 
+Enter the price of the hotel: 
+150 
+Hotel booked for $150.0. 
+Welcome to the Travel Booking System 
+1. Book a flight 
+2. Book a hotel 
+3. Book a car rental 
+4. View booking details 
+5. Exit 
+Please select an option (1-5): 
+4 
+__________________________________________________________
+Booking Summary: 
+Flight: $200.0 
+Hotel: $150.0 
+Car Rental: $0 
+Total price before discount: $350.0 
+Applied discount: 10.0% 
+Total price after discount: $315.00 
+Welcome to the Travel Booking System 
+1. Book a flight 
+2. Book a hotel 
+3. Book a car rental 
+4. View booking details 
+5. Exit 
+Please select an option (1-5): 
+5 
+Thank you for using the Travel Booking System! Goodbye. 

@@ -1,0 +1,28 @@
+start program
+
+
+crate dictionary
+
+
+
+enter while loop
+
+
+show menu
+
+get choice
+
+
+option 1
+
+ption 2
+
+option 3
+
+option 4
+
+option 5
+
+return to menu
+
+repate until exit

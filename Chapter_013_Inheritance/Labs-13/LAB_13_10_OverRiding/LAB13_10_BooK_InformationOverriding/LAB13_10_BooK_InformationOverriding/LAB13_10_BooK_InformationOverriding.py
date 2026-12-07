@@ -57,7 +57,14 @@ class Encyclopedia(Libro):
         #Display Encyclopedia- specific attributes
         print(f"   Edition: {self.edition}")
         print(f"   Number of Pages: {self.num_pages}")
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
 
+>>>>>>> c88e96efec1510166c221ea36d1590e5165df94e
+=======
+
+>>>>>>> c88e96efec1510166c221ea36d1590e5165df94e
 if __name__ == "__main__":
     #Get input values for the Libro object
     title = input()
